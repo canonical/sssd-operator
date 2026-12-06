@@ -29,7 +29,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     # Testing
-    "coverage[toml] ~= 7.17",
+    "coverage[toml] ~= 7.18",
     "ops[testing] ~= 3.9",
     "pyfakefs ~= 6.3",
     # pytest 9.2 removed `FixtureManager._arg2fixturedefs`, which pytest-bdd
