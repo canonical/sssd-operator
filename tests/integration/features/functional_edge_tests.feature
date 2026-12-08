@@ -5,8 +5,7 @@ Feature: Functional edge tests
 
   Scenario: Deploy the SSSD charm with a principal charm
     Given I pack a 'sssd' charm
-    And I store the host architecture as 'arch'
-    And I add model 'sssd' with constraints 'arch={arch}'
+    And I add model 'sssd' with constraints 'arch=${runtime.juju_architecture}'
     And I switch to model 'sssd'
     And I deploy 'sssd' from a local charm located at 'sssd.charm'
     And I deploy 'ubuntu' on base 'ubuntu@26.04' from channel 'latest/stable'
@@ -17,7 +16,7 @@ Feature: Functional edge tests
   Scenario: Integrate SSSD with an LDAP server
     Given 'sssd' is deployed
     And I store the host architecture as 'arch'
-    And I add model 'ldap' with constraints 'arch={arch}'
+    And I add model 'ldap' with constraints 'arch=${runtime.juju_architecture}'
     And I set 'cloudinit-userdata' for model 'ldap' to 'tests/integration/assets/openldap-cloud-init.yaml'
     And I deploy 'ubuntu' in model 'ldap' on base 'ubuntu@26.04' from channel 'latest/stable' with name 'openldap'
     And I deploy 'ldap-integrator' in model 'sssd' on base 'ubuntu@24.04' from channel 'latest/edge'
