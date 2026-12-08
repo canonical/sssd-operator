@@ -23,7 +23,7 @@ dependencies = [
     "charmed-hpc-libs[ops] ~= 0.8",
     "charmed-openssh-ssh-config-interface ~= 0.1",
     "charmlibs-interfaces-certificate-transfer ~= 1.1",
-    "charmlibs-interfaces-ldap ~= 1.1",
+    "charmlibs-interfaces-ldap~=1.2",
 ]
 
 [project.optional-dependencies]
@@ -38,7 +38,7 @@ dev = [
     "pytest ~= 9.1.0",
     "pytest-mock ~= 3.17",
     "pytest-order ~= 1.5",
-    "pytest-jubilant-bdd ~= 0.20",
+    "pytest-jubilant-bdd~=0.21",
 
     # Linting
     "ruff",
