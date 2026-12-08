@@ -38,7 +38,7 @@ dev = [
     "pytest ~= 9.1.0",
     "pytest-mock ~= 3.17",
     "pytest-order ~= 1.5",
-    "pytest-jubilant-bdd ~= 0.20",
+    "pytest-jubilant-bdd ~= 0.21",
 
     # Linting
     "ruff",
