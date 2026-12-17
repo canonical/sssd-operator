@@ -111,6 +111,7 @@ fmt: lock
 lint: lock
     {{ uv_run }} codespell {{ project_dir }}
     {{ uv_run }} ruff check {{ src_dir }} {{ tests_dir }}
+    {{ uv_run }} charmlint .
 
 # Perform type checking
 typecheck: lock
